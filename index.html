@@ -1,0 +1,331 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Bloom Bridge - Exportación de flores frescas desde Colombia hacia mercados internacionales.">
+
+<title>Bloom Bridge</title>
+
+<link rel="icon" href="static/img/favicon.png">
+
+<link rel="stylesheet" href="static/css/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+
+    <div class="logo"> Bloom Bridge</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#productos">Products</a>
+        <a href="#contacto">Contact</a>
+    </nav>
+<!-- EMAILJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+    emailjs.init("ddXqBrr8ANGpkD2Nw"); // 👈 aquí va tu clave
+})();
+</script>
+
+</header>
+
+<!-- ===================================================== -->
+<!-- ======================== HERO PRO =================== -->
+<!-- ===================================================== -->
+
+<section class="hero">
+
+    <div class="hero-content reveal">
+
+        <h1>BLOOM BRIDGE</h1>
+
+        <p class="hero-sub">
+            Premium Colombian flowers supplied directly from farms 
+            to wholesalers and florists across the United States.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="btn-primary">View Availability</button>
+            <button class="btn-secondary">Become a Buyer</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about-pro">
+
+    <div class="about-header reveal">
+        <h2>Connecting Colombian Flowers with Global Markets</h2>
+
+        <p>
+            We connect premium Colombian flower farms with international wholesalers,
+            ensuring quality, consistency, and long-term partnerships.
+        </p>
+    </div>
+
+    <div class="about-cards">
+
+        <div class="about-card reveal">
+            <i class="fas fa-seedling icon"></i>
+            <h3>Farm Direct</h3>
+            <p>Direct sourcing from certified Colombian farms.</p>
+        </div>
+
+        <div class="about-card reveal">
+            <i class="fas fa-plane icon"></i>
+            <h3>Air Freight</h3>
+            <p>Efficient weekly shipments to the U.S.</p>
+        </div>
+
+        <div class="about-card reveal">
+            <i class="fas fa-snowflake icon"></i>
+            <h3>Cold Chain</h3>
+            <p>Freshness preserved from harvest to delivery.</p>
+        </div>
+
+        <div class="about-card reveal">
+            <i class="fas fa-check-circle icon"></i>
+            <h3>Reliable Supply</h3>
+            <p>Consistent availability for wholesalers.</p>
+        </div>
+
+    </div>
+
+</section> <!-- 🔥 YA CORREGIDO -->
+
+<!-- ================= PRODUCTOS ================= -->
+<section id="productos" class="productos">
+
+    <div class="productos-header reveal">
+        <h2>Our Flowers</h2>
+        <p>Premium Colombian flowers curated for global markets</p>
+    </div>
+
+    <div class="grid-productos">
+
+        <div class="card reveal">
+            <div class="img-producto img1"></div>
+            <div class="info">
+                <h3>Roses</h3>
+                <span>Signature collection</span>
+            </div>
+        </div>
+
+        <div class="card reveal">
+            <div class="img-producto img2"></div>
+            <div class="info">
+                <h3>Chrysanthemums</h3>
+                <span>Long-lasting elegance</span>
+            </div>
+        </div>
+
+        <div class="card reveal">
+            <div class="img-producto img3"></div>
+            <div class="info">
+                <h3>Carnations</h3>
+                <span>High stem quality</span>
+            </div>
+        </div>
+
+        <div class="card reveal">
+            <div class="img-producto img4"></div>
+            <div class="info">
+                <h3>Greens</h3>
+                <span>Premium complements</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>   
+
+
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto" class="contacto-split">
+
+    <div class="contacto-container">
+
+        <!-- IZQUIERDA -->
+        <div class="contacto-left reveal">
+
+            <h2>Contact Bloom Bridge</h2>
+
+            <p>
+                Premium Colombian flowers, delivered with precision.
+                Let’s build long-term partnerships with trust and quality.
+            </p>
+
+            <div class="linea"></div>
+
+            <!-- INFO -->
+            <div class="contacto-info">
+
+                <div class="info-item">
+                    <span>Email</span>
+                    <p>contact@bloombridge.com</p>
+                </div>
+
+                <div class="info-item">
+                    <span>Markets</span>
+                    <p>USA Wholesale</p>
+                </div>
+
+            </div>
+
+            <!-- REDES -->
+            <div class="redes">
+                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/573000000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+
+        </div>
+
+        <!-- DERECHA -->
+        <div class="contacto-right reveal">
+
+            <form id="formulario">
+
+                <h3>Send a Message</h3>
+
+                <input type="text" name="nombre" placeholder="Your Name" required>
+                <input type="text" name="empresa" placeholder="Company">
+                <input type="email" name="correo" placeholder="Email Address" required>
+                <textarea name="mensaje" placeholder="Your message..." required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =================UBICACION  ================= -->
+<!-- ===================================================== -->
+<section class="ubicacion-pro">
+
+    <div class="ubicacion-texto reveal">
+
+        <h2>Global Presence</h2>
+
+        <p>
+            We export premium Colombian flowers to key wholesale markets 
+            across the United States.
+        </p>
+
+        <div class="ruta">
+            <span>🇨🇴 Colombia</span>
+            <span>✈️</span>
+            <span>🇺🇸 Miami</span>
+            <span>•</span>
+            <span>New York</span>
+            <span>•</span>
+            <span>Dallas</span>
+        </div>
+
+    </div>
+
+    <!-- MAPA GRANDE CENTRADO -->
+    <div class="mapa-full reveal">
+
+       <iframe 
+            src="https://maps.google.com/maps?q=4.5709,-74.2973&z=6&output=embed"
+            loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2026 Bloom Bridge</p>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+const elements = document.querySelectorAll('.reveal');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('active');
+        }
+    });
+});
+
+elements.forEach(el => observer.observe(el));
+</script>
+<!-- ================= SCRIPT FORMULARIO ================= -->
+
+
+<!-- MENSAJES BONITOS -->
+<div id="mensajeExito" class="mensaje-exito">
+    <i class="fas fa-check-circle"></i>
+    Message sent successfully 💌
+</div>
+
+<div id="mensajeError" class="mensaje-error">
+    <i class="fas fa-times-circle"></i>
+    Error sending message ❌
+</div>
+
+<!-- SCRIPT -->
+<script>
+const formulario = document.getElementById('formulario');
+
+const mensajeExito = document.getElementById("mensajeExito");
+const mensajeError = document.getElementById("mensajeError");
+
+formulario.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    emailjs.sendForm(
+        'service_5oetkvp',
+        'template_ar8ilhe',
+        this
+    )
+    .then(function() {
+
+        mensajeExito.classList.add("show");
+        formulario.reset();
+
+        setTimeout(() => {
+            mensajeExito.classList.remove("show");
+        }, 3000);
+
+    })
+    .catch(function(error) {
+        console.error(error);
+
+        mensajeError.classList.add("show");
+
+        setTimeout(() => {
+            mensajeError.classList.remove("show");
+        }, 3000);
+    });
+});
+</script>
+
+
+</body>
+</html>
