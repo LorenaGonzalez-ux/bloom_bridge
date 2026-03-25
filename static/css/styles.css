@@ -885,3 +885,159 @@ footer {
         flex-direction: column; /* menú en columna */
     }
 }
+/* ===================================================== */
+/* 🔥 RESPONSIVE PRO (TODOS LOS DISPOSITIVOS) */
+/* ===================================================== */
+
+/* EVITA SCROLL HORIZONTAL */
+body {
+    overflow-x: hidden;
+}
+
+/* ================= MOBILE (CELULARES) ================= */
+@media (max-width: 600px) {
+
+    /* HEADER */
+    .header {
+        flex-direction: column;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    /* HERO */
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-content {
+        padding: 25px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero-sub {
+        font-size: 14px;
+    }
+
+    /* ABOUT */
+    .about-pro {
+        padding: 80px 20px;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* PRODUCTOS */
+    .productos {
+        padding: 80px 20px;
+    }
+
+    .grid-productos {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* CONTACTO */
+    .contacto-container {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+        gap: 40px;
+    }
+
+    .contacto-left {
+        text-align: center;
+        align-items: center;
+    }
+
+    .contacto-info {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .contacto-right {
+        padding: 30px;
+    }
+
+    /* MAPA */
+    .mapa-full iframe {
+        height: 260px;
+    }
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    /* HEADER */
+    .header {
+        padding: 20px 30px;
+    }
+
+    /* HERO */
+    .hero-content {
+        padding: 40px;
+    }
+
+    /* ABOUT */
+    .about-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    /* PRODUCTOS */
+    .grid-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* CONTACTO */
+    .contacto-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 0 30px;
+    }
+
+    .contacto-left {
+        text-align: center;
+        align-items: center;
+    }
+
+    .contacto-info {
+        justify-content: center;
+    }
+
+    /* MAPA */
+    .mapa-full iframe {
+        height: 320px;
+    }
+}
+
+/* ================= PANTALLAS GRANDES ================= */
+@media (min-width: 1400px) {
+
+    .productos {
+        padding: 150px 120px;
+    }
+
+    .grid-productos {
+        gap: 50px;
+    }
+
+    .about-pro {
+        padding: 140px 80px;
+    }
+
+    .contacto-container {
+        max-width: 1400px;
+    }
+}
